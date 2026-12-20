@@ -1,7 +1,7 @@
 namespace db_qdrant;
 
 import std;
-import .internal.core;
+import .internal.db_qdrant_core;
 
 struct PointCollection {
     dim:   i64     = 2,
@@ -46,7 +46,7 @@ fn search_points(c: PointCollection&, req_id: i64, qdim: i64, qx: i64, qy: i64, 
     var best_score: i64 = -999999;
     for i in 0..c.count {
         if filter_tag > 0 && c.tag[i] != filter_tag { continue; }
-        let dot = core::dot2(qx, qy, c.vx[i], c.vy[i]);
+        let dot = db_qdrant_core::dot2(qx, qy, c.vx[i], c.vy[i]);
         if dot >= min_score {
             hits += 1;
             if dot > best_score {

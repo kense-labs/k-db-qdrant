@@ -1,4 +1,4 @@
-namespace core;
+namespace db_qdrant_core;
 
 import std;
 
