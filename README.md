@@ -1,6 +1,6 @@
 # k-db-qdrant
 
-K0656 · 向量集合客户端 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0656 · 向量集合客户端 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Qdrant 向量点集合检索器，计算 2D 整数向量点积相似度，结合 payload 标签过滤与最低分阈值返回最佳点。
 
@@ -11,7 +11,7 @@ Qdrant 向量点集合检索器，计算 2D 整数向量点积相似度，结合
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import db_qdrant;`：
 
 ```sh
-k add kense-labs/k-db-qdrant --version "^0.1.0"
+k add kense-labs/k-db-qdrant --version "^0.1.1"
 k lock
 k audit
 ```
